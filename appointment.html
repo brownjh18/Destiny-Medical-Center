@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment at Destiny Medical Center - easy online scheduling for all your healthcare needs.">
+    <meta name="keywords" content="book appointment, schedule appointment, medical appointment, Destiny Medical Center">
+    <title>Book Appointment - Destiny Medical Center</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="contact-info">
+                    <a href="tel:+256123456789"><i class="fas fa-phone"></i> +256 123 456 789</a>
+                    <a href="mailto:info@destinymedicalcenter.com"><i class="fas fa-envelope"></i> info@destinymedicalcenter.com</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Destiny Medical Center</h1>
+                        <span>Compassionate Care, Excellence in Healing</span>
+                    </div>
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="doctors.html">Our Doctors</a></li>
+                        <li><a href="appointment.html" class="active">Appointment</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Book an Appointment</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Appointment</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Schedule Your Visit</h2>
+                <p>Fill out the form below to book an appointment with our medical professionals.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                <!-- Appointment Form -->
+                <div>
+                    <div class="contact-form">
+                        <h3 style="margin-bottom: 25px; text-align: center;">Appointment Request Form</h3>
+                        <form id="appointmentForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="dateOfBirth">Date of Birth *</label>
+                                <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentDate">Preferred Appointment Date *</label>
+                                <input type="date" id="appointmentDate" name="appointmentDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Time *</label>
+                                <select id="preferredTime" name="preferredTime" required>
+                                    <option value="">Select a time</option>
+                                    <option value="08:00">08:00 AM</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="department">Department *</label>
+                                <select id="department" name="department" required>
+                                    <option value="">Select a department</option>
+                                    <option value="general-medicine">General Medicine</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="maternity">Maternity Services</option>
+                                    <option value="surgery">Surgery</option>
+                                    <option value="emergency">Emergency</option>
+                                    <option value="laboratory">Laboratory</option>
+                                    <option value="pharmacy">Pharmacy</option>
+                                    <option value="radiology">Radiology</option>
+                                    <option value="dental">Dental Care</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="doctor">Preferred Doctor (Optional)</label>
+                                <select id="doctor" name="doctor">
+                                    <option value="">Any Available Doctor</option>
+                                    <option value="dr-sarah">Dr. Sarah Namukwaya</option>
+                                    <option value="dr-john">Dr. John Okello</option>
+                                    <option value="dr-grace">Dr. Grace Nakibuule</option>
+                                    <option value="dr-michael">Dr. Michael Kuteesa</option>
+                                    <option value="dr-robert">Dr. Robert Mugisha</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="reason">Reason for Visit *</label>
+                                <textarea id="reason" name="reason" placeholder="Please describe your symptoms or reason for the appointment" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="additionalNotes">Additional Notes (Optional)</label>
+                                <textarea id="additionalNotes" name="additionalNotes" placeholder="Any additional information we should know"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Submit Appointment Request</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Appointment Info -->
+                <div>
+                    <h3 style="margin-bottom: 20px;">Appointment Information</h3>
+                    
+                    <div class="card" style="margin-bottom: 20px;">
+                        <div class="card-body">
+                            <h4><i class="fas fa-clock" style="color: var(--primary-color); margin-right: 10px;"></i> Operating Hours</h4>
+                            <ul style="margin-top: 15px; margin-left: 35px;">
+                                <li style="margin-bottom: 8px;"><strong>Monday - Friday:</strong> 8:00 AM - 8:00 PM</li>
+                                <li style="margin-bottom: 8px;"><strong>Saturday:</strong> 8:00 AM - 5:00 PM</li>
+                                <li style="margin-bottom: 8px;"><strong>Sunday:</strong> 9:00 AM - 2:00 PM</li>
+                                <li><strong>Emergency:</strong> 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 20px;">
+                        <div class="card-body">
+                            <h4><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 10px;"></i> Book by Phone</h4>
+                            <p style="margin-top: 15px;">Prefer to book over the phone? Call our appointment desk:</p>
+                            <p style="font-size: 1.3rem; font-weight: 600; color: var(--primary-color);">+256 123 456 789</p>
+                            <p style="font-size: 0.9rem; color: var(--text-light);">Lines open Mon-Sat, 8AM-5PM</p>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 20px;">
+                        <div class="card-body">
+                            <h4><i class="fab fa-whatsapp" style="color: var(--primary-color); margin-right: 10px;"></i> WhatsApp Booking</h4>
+                            <p style="margin-top: 15px;">Book via WhatsApp for quick response:</p>
+                            <a href="https://wa.me/256123456789" class="btn btn-success btn-sm mt-10" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h4><i class="fas fa-info-circle" style="color: var(--primary-color); margin-right: 10px;"></i> What to Bring</h4>
+                            <ul style="margin-top: 15px; margin-left: 35px;">
+                                <li style="margin-bottom: 8px;">Valid ID (National ID or Passport)</li>
+                                <li style="margin-bottom: 8px;">Previous medical records (if any)</li>
+                                <li style="margin-bottom: 8px;">Insurance card (if applicable)</li>
+                                <li style="margin-bottom: 8px;">List of current medications</li>
+                                <li>Payment method</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opening Hours Section -->
+    <section class="section section-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Opening Hours</h2>
+                <p>Plan your visit with our convenient operating hours.</p>
+            </div>
+            <div class="hours-grid">
+                <div class="hours-item">
+                    <span class="day">Monday - Friday</span>
+                    <span class="time">8:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Saturday</span>
+                    <span class="time">8:00 AM - 5:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Sunday</span>
+                    <span class="time">9:00 AM - 2:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Emergency Services</span>
+                    <span class="time">24/7</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <div class="logo-icon" style="background-color: var(--primary-color); width: 45px; height: 45px;">
+                            <i class="fas fa-heartbeat" style="font-size: 1.2rem;"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1 style="color: white; font-size: 1.3rem; margin-bottom: 0;">Destiny Medical Center</h1>
+                        </div>
+                    </div>
+                    <p>Providing quality healthcare services with compassion and excellence.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="doctors.html">Our Doctors</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#general-medicine">General Medicine</a></li>
+                        <li><a href="services.html#pediatrics">Pediatrics</a></li>
+                        <li><a href="services.html#maternity">Maternity</a></li>
+                        <li><a href="services.html#surgery">Surgery</a></li>
+                        <li><a href="services.html#laboratory">Laboratory</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 123 Medical Center Road, Kampala</p>
+                    <p><i class="fas fa-phone" style="margin-right: 10px;"></i> +256 123 456 789</p>
+                    <p><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@destinymedicalcenter.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Destiny Medical Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
