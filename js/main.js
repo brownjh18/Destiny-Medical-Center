@@ -114,8 +114,66 @@ function initFormValidation() {
             e.preventDefault();
             
             if (validateForm(this)) {
-                // Form is valid - you can add your form submission logic here
-                showNotification('Thank you! Your message has been sent successfully.', 'success');
+                // Check if this is a form with email
+                const formEmail = this.getAttribute('data-form-email');
+                if (formEmail) {
+                    // Check if this is the contact form or appointment form
+                    const isContactForm = this.id === 'contactForm';
+                    
+                    if (isContactForm) {
+                        // Contact form fields
+                        const name = this.querySelector('[name="name"]').value;
+                        const email = this.querySelector('[name="email"]').value;
+                        const phone = this.querySelector('[name="phone"]')?.value || '';
+                        const subject = this.querySelector('[name="subject"]').value;
+                        const message = this.querySelector('[name="message"]').value;
+                        
+                        const mailSubject = encodeURIComponent('Contact Form: ' + subject);
+                        const mailBody = encodeURIComponent(
+                            'Name: ' + name + '\n' +
+                            'Email: ' + email + '\n' +
+                            'Phone: ' + phone + '\n' +
+                            'Subject: ' + subject + '\n\n' +
+                            'Message:\n' + message
+                        );
+                        
+                        window.location.href = 'mailto:' + formEmail + '?subject=' + mailSubject + '&body=' + mailBody;
+                        showNotification('Your email client will open to send the message.', 'success');
+                    } else {
+                        // Appointment form fields
+                        const firstName = this.querySelector('[name="firstName"]').value;
+                        const lastName = this.querySelector('[name="lastName"]').value;
+                        const email = this.querySelector('[name="email"]').value;
+                        const phone = this.querySelector('[name="phone"]').value;
+                        const dateOfBirth = this.querySelector('[name="dateOfBirth"]').value;
+                        const appointmentDate = this.querySelector('[name="appointmentDate"]').value;
+                        const preferredTime = this.querySelector('[name="preferredTime"]').value;
+                        const department = this.querySelector('[name="department"]').value;
+                        const doctor = this.querySelector('[name="doctor"]')?.value || 'Any Available Staff';
+                        const reason = this.querySelector('[name="reason"]').value;
+                        const additionalNotes = this.querySelector('[name="additionalNotes"]')?.value || '';
+                        
+                        const mailSubject = encodeURIComponent('Appointment Request: ' + firstName + ' ' + lastName);
+                        const mailBody = encodeURIComponent(
+                            'Appointment Request\n\n' +
+                            'Name: ' + firstName + ' ' + lastName + '\n' +
+                            'Email: ' + email + '\n' +
+                            'Phone: ' + phone + '\n' +
+                            'Date of Birth: ' + dateOfBirth + '\n' +
+                            'Preferred Date: ' + appointmentDate + '\n' +
+                            'Preferred Time: ' + preferredTime + '\n' +
+                            'Department: ' + department + '\n' +
+                            'Preferred Doctor: ' + doctor + '\n\n' +
+                            'Reason for Visit:\n' + reason + '\n\n' +
+                            'Additional Notes:\n' + additionalNotes
+                        );
+                        
+                        window.location.href = 'mailto:' + formEmail + '?subject=' + mailSubject + '&body=' + mailBody;
+                        showNotification('Your email client will open to send the appointment request.', 'success');
+                    }
+                } else {
+                    showNotification('Thank you! Your message has been sent successfully.', 'success');
+                }
                 this.reset();
             }
         });
