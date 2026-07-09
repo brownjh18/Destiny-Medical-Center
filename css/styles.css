@@ -567,6 +567,38 @@ p {
     background: linear-gradient(135deg, rgba(111, 66, 193, 0.4) 0%, rgba(74, 44, 122, 0.4) 100%);
 }
 
+/* Home Page Departments Section */
+.home-departments .card {
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.home-departments .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.home-departments .service-image {
+    height: 180px;
+    transition: var(--transition);
+}
+
+.home-departments .card:hover .service-image {
+    transform: scale(1.05);
+}
+
+.home-departments .card-icon {
+    position: static;
+    margin: 0 auto 15px;
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+}
+
+.home-departments .card-body {
+    text-align: center;
+}
+
 /* ===================================
    Doctors Section
    =================================== */
